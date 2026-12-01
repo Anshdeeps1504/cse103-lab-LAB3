@@ -15,12 +15,19 @@ Computer Fundamentals & Career Pathways (CSE103) course at
 
 ```text
 cse103-lab-LAB3/
-├── README.md
-├── MARKDOWN_GUIDE.md
+├── .gitignore
 ├── CHANGELOG.md
-├── main.py
-└── .gitignore
-```
+├── MARKDOWN_GUIDE.md
+├── README.md
+├── my_resume_v1.pdf
+├── users.json
+├── src/
+│   ├── main.py
+│   └── README.md
+├── tests/
+│   └── test_main.py
+└── docs/
+    └── setup.md```
 
 ## Skills Demonstrated
 
@@ -39,7 +46,7 @@ git clone https://github.com/Anshdeeps1504/cse103-lab-LAB3.git
 
 cd cse103-lab-LAB3
 
-python3 main.py
+python3 src/main.py
 ```
 
 ## Key Learning Outcomes
